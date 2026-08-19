@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ScamShield NG | Stay Safe Online</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="logo">
+            🛡️ ScamShield <span>NG</span>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#features">Features</a>
+            <a href="#learn">Learn</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <button class="nav-button" onclick="openAssistant()">
+            Ask ScamShield AI
+        </button>
+    </header>
+
+
+    <!-- Hero Section -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <p class="badge">🇳🇬 Nigerian Cybersecurity Awareness</p>
+
+                <h1>
+                    Stay Safe.<br>
+                    <span>Think Smart.</span>
+                </h1>
+
+                <p class="hero-text">
+                    ScamShield NG helps you understand online threats,
+                    recognize scams and learn how to protect your digital life.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <button class="primary-btn" onclick="openAssistant()">
+                        🤖 Ask ScamShield AI
+                    </button>
+
+                    <button class="secondary-btn" onclick="scrollToAnalyzer()">
+                        🔍 Check a Message
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <div class="hero-card">
+
+                <div class="shield-icon">🛡️</div>
+
+                <h3>Cyber Protection</h3>
+
+                <p>
+                    Learn how to identify phishing, scams,
+                    suspicious messages and other online threats.
+                </p>
+
+                <div class="status">
+                    <span></span> Protection starts with awareness
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Features -->
+        <section class="section" id="features">
+
+            <div class="section-heading">
+
+                <p class="small-title">WHAT WE OFFER</p>
+
+                <h2>Protect yourself online</h2>
+
+                <p>
+                    Simple cybersecurity tools designed for everyday users.
+                </p>
+
+            </div>
+
+
+            <div class="features-grid">
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">🤖</div>
+
+                    <h3>ScamShield AI</h3>
+
+                    <p>
+                        Ask cybersecurity questions and receive
+                        simple defensive guidance.
+                    </p>
+
+                    <button onclick="openAssistant()">
+                        Ask a Question →
+                    </button>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">🎣</div>
+
+                    <h3>Scam Analyzer</h3>
+
+                    <p>
+                        Learn to recognize warning signs in
+                        suspicious messages and phishing attempts.
+                    </p>
+
+                    <button onclick="scrollToAnalyzer()">
+                        Analyze Message →
+                    </button>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">📚</div>
+
+                    <h3>Learn Cybersecurity</h3>
+
+                    <p>
+                        Explore cybersecurity concepts and
+                        practical safety tips.
+                    </p>
+
+                    <button onclick="scrollToLearn()">
+                        Start Learning →
+                    </button>
+
+                </div>
+
+
+                <div class="feature-card">
+
+                    <div class="feature-icon">🧠</div>
+
+                    <h3>Cyber Quiz</h3>
+
+                    <p>
+                        Test your cybersecurity knowledge
+                        and improve your awareness.
+                    </p>
+
+                    <button onclick="showComingSoon()">
+                        Take Quiz →
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Analyzer -->
+        <section class="analyzer-section" id="analyzer">
+
+            <div class="analyzer-container">
+
+                <div class="section-heading">
+
+                    <p class="small-title">SCAM CHECKER</p>
+
+                    <h2>Received a suspicious message?</h2>
+
+                    <p>
+                        Paste the message below and ScamShield will
+                        help identify common warning signs.
+                    </p>
+
+                </div>
+
+
+                <textarea
+                    id="messageInput"
+                    placeholder="Paste a suspicious SMS, WhatsApp message or email here..."
+                ></textarea>
+
+
+                <button class="primary-btn analyze-btn" onclick="analyzeMessage()">
+                    🔍 Check Message
+                </button>
+
+
+                <div id="analysisResult" class="analysis-result"></div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Learning -->
+        <section class="section" id="learn">
+
+            <div class="section-heading">
+
+                <p class="small-title">LEARN</p>
+
+                <h2>Cybersecurity basics</h2>
+
+                <p>
+                    Start with the fundamentals of staying safe online.
+                </p>
+
+            </div>
+
+
+            <div class="learning-grid">
+
+                <article>
+                    <span>🎣</span>
+                    <h3>Phishing</h3>
+                    <p>
+                        Learn how attackers use fake messages
+                        and websites to trick users.
+                    </p>
+                </article>
+
+
+                <article>
+                    <span>🔑</span>
+                    <h3>Password Security</h3>
+                    <p>
+                        Learn how to create and protect strong passwords.
+                    </p>
+                </article>
+
+
+                <article>
+                    <span>📱</span>
+                    <h3>Account Security</h3>
+                    <p>
+                        Learn practical ways to protect your online accounts.
+                    </p>
+                </article>
+
+
+                <article>
+                    <span>🚨</span>
+                    <h3>Incident Response</h3>
+                    <p>
+                        Learn what to do when you suspect
+                        your account or device has been compromised.
+                    </p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- About -->
+        <section class="about-section" id="about">
+
+            <div>
+
+                <p class="small-title">ABOUT SCAMSHIELD NG</p>
+
+                <h2>Cybersecurity education for everyone.</h2>
+
+                <p>
+                    ScamShield NG is a cybersecurity awareness project
+                    designed to help everyday internet users recognize
+                    threats and make safer decisions online.
+                </p>
+
+            </div>
+
+            <div class="about-box">
+
+                <strong>🛡️</strong>
+
+                <p>
+                    Awareness is the first layer of protection.
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <div class="logo">
+            🛡️ ScamShield <span>NG</span>
+        </div>
+
+        <p>
+            © 2026 ScamShield NG. Cybersecurity awareness project.
+        </p>
+
+    </footer>
+
+
+    <!-- AI Assistant Modal -->
+    <div id="assistantModal" class="modal">
+
+        <div class="modal-content">
+
+            <button class="close-btn" onclick="closeAssistant()">
+                ×
+            </button>
+
+            <div class="ai-icon">🤖</div>
+
+            <h2>ScamShield AI</h2>
+
+            <p>
+                Ask a cybersecurity question.
+            </p>
+
+            <textarea
+                id="questionInput"
+                placeholder="Example: How can I recognize a phishing message?"
+            ></textarea>
+
+            <button class="primary-btn" onclick="askAI()">
+                Ask ScamShield
+            </button>
+
+            <div id="aiResponse" class="ai-response"></div>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
